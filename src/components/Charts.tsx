@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react';
-import { family } from '../lib/family';
+import { family, ROMAN } from '../lib/family';
 import { useI18n } from '../lib/i18n';
-import { ROMAN } from '../lib/family';
 
 const seriesColor = (b: number | null) => (b === null ? 'var(--trunk)' : `var(--b${b})`);
 const SERIES: (number | null)[] = [null, ...family.branches.map((b) => b.index)];

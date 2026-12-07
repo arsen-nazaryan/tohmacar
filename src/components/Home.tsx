@@ -17,7 +17,7 @@ function HeroTree() {
   const root = family.byId.get(family.rootId)!;
   return (
     <a className="hero-art" href={href.tree()} aria-label={t.openTree}>
-      <svg viewBox="-420 -420 840 840" className="hero-tree">
+      <svg viewBox="-420 -420 840 840" className="hero-tree" aria-hidden="true">
         {layout.branchSectors.map((s) => (
           <path key={s.id} d={wedgePath(BAND_IN, BAND_OUT, s.lo, s.hi)} fill={`var(--b${s.branch})`} className="ht-band" />
         ))}
@@ -124,7 +124,7 @@ export function Home() {
             <div className="stat"><CountUp to={total} /><span>{t.statPeople}</span></div>
             <div className="stat"><CountUp to={family.generations} /><span>{t.statGenerations}</span></div>
             <div className="stat"><CountUp to={family.branches.length} /><span>{t.statBranches}</span></div>
-            <div className="stat"><b>1780</b><span>{t.statSince}</span></div>
+            <div className="stat"><b>{family.byId.get(family.rootId)!.year}</b><span>{t.statSince}</span></div>
           </div>
         </div>
       </section>

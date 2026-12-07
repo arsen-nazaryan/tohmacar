@@ -3,7 +3,7 @@ import { genitive, latinKey, titleCase, toLatin } from './armenian';
 import { ancestors, family } from './family';
 import { kinship } from './kinship';
 import { computeLayout } from './layout';
-import { search } from './search';
+import { search, SEARCH_EXAMPLES } from './search';
 
 const f = family;
 const named = (name: string) => f.people.filter((p) => p.name === name);
@@ -63,6 +63,10 @@ describe('search', () => {
     expect(search(f, 'Արսեն Սամվելի')[0].person.id).toBe(arsen.id);
     expect(search(f, 'arsen samvel')[0].person.id).toBe(arsen.id);
     expect(search(f, 'Արսեն Նազարյան').map((h) => h.person.id)).toContain(arsen.id);
+  });
+  it('finds someone for every example query shown to visitors', () => {
+    for (const q of [...SEARCH_EXAMPLES.hy, ...SEARCH_EXAMPLES.en]) expect(search(f, q).length, q).toBeGreaterThan(0);
+    expect(search(f, 'Gagik Aramayis')[0].matchedAncestors.length).toBe(1);
   });
   it('accepts the surname first, as in official documents', () => {
     expect(search(f, 'Նազարյան Արսեն Սամվելի')[0].person.id).toBe(arsen.id);

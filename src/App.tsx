@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { family } from './lib/family';
 import { I18nContext, makeI18n, useI18n, type Lang } from './lib/i18n';
-import { AppContext, href, navigate, useApp as useAppCtx, useHashRoute, useMediaQuery, useStored, type Route } from './hooks/useApp';
+import { AppContext, href, navigate, useApp, useHashRoute, useMediaQuery, useStored, type Route } from './hooks/useApp';
 import { FACEBOOK_URL, INSTAGRAM_URL } from './config';
 import { Explorer } from './components/Explorer';
 import { Home } from './components/Home';
@@ -26,7 +26,7 @@ function SearchDialog({ onClose }: { onClose: () => void }) {
       <div className="palette-backdrop" onClick={onClose} />
       <div className="palette" role="dialog" aria-modal="true" aria-label={t.searchShort}>
         <SearchBox inline autoFocus onPick={pick} onEscape={onClose} />
-        <div className="palette-hint">Esc — {t.close}</div>
+        <button className="palette-close" onClick={onClose}><kbd>Esc</kbd>{t.close}</button>
       </div>
     </>
   );
@@ -37,7 +37,7 @@ function Header({ route, theme, setTheme, lang, setLang }: {
 }) {
   const i18n = useI18n();
   const { t } = i18n;
-  const { meId } = useAppCtx();
+  const { meId, openSearch } = useApp();
   const me = meId !== null ? family.byId.get(meId) : undefined;
   const isMac = /Mac|iPhone|iPad/.test(navigator.platform);
   const nav = [
@@ -45,7 +45,6 @@ function Header({ route, theme, setTheme, lang, setLang }: {
     { to: href.tree(), label: t.navTree, page: 'tree', icon: IconTree },
     { to: href.list(), label: t.navList, page: 'list', icon: IconList },
   ] as const;
-  const { openSearch } = useAppCtx();
   return (
     <>
       <header className="header">
@@ -82,7 +81,6 @@ function Header({ route, theme, setTheme, lang, setLang }: {
   );
 }
 
-
 function Footer() {
   const i18n = useI18n();
   const { t } = i18n;
@@ -91,7 +89,7 @@ function Footer() {
       <div className="container footer-inner">
         <span>© 2026 <b>{i18n.lang === 'hy' ? 'Արսեն Նազարյան' : 'Arsen Nazaryan'}</b> · {t.footerMade}</span>
         <span className="footer-right">
-          {t.updated}՝ {family.updated.split('-').reverse().join('.')}
+          {t.updated} {family.updated.split('-').reverse().join('.')}
           <span className="socials">
             <a href={FACEBOOK_URL} target="_blank" rel="noreferrer" aria-label="Facebook" title="Facebook"><IconFacebook width={18} height={18} /></a>
             <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram"><IconInstagram width={18} height={18} /></a>
@@ -114,7 +112,11 @@ export default function App() {
   const [toastMsg, setToastMsg] = useState<string | null>(null);
   const i18n = useMemo(() => makeI18n(lang), [lang]);
 
-  useEffect(() => { document.documentElement.dataset.theme = theme; }, [theme]);
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    const bar = theme === 'dark' ? '#14110d' : '#fbf8f3';
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', bar));
+  }, [theme]);
   useEffect(() => { document.documentElement.lang = lang; }, [lang]);
   useEffect(() => {
     const p = route.page !== 'home' && route.id !== null ? family.byId.get(route.id) : undefined;

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { family, lineageIds, type Person } from '../lib/family';
-import { lineageText, useI18n } from '../lib/i18n';
+import { branchLabel, lineageText, useI18n } from '../lib/i18n';
 import { href, navigate, useApp } from '../hooks/useApp';
 import { BranchChips, GenSelect } from './Explorer';
 import { IconChevron } from './Icons';
@@ -88,7 +88,7 @@ export function ListPage({ id, branch: initialBranch }: { id: number | null; bra
               <section key={String(b)} className="gen-group">
                 <h3>
                   <span className="dot" style={{ background: b === null ? 'var(--trunk)' : `var(--b${b})` }} />
-                  {b === null ? t.trunkLabel : t.branchOf(i18n.lang === 'hy' ? family.byId.get(family.branches[b].headId)!.name : family.byId.get(family.branches[b].headId)!.latin)}
+                  {branchLabel(family, people[0], i18n)}
                   <span className="muted">· {people.length}</span>
                 </h3>
                 <div className="gen-grid">

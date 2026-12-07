@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useState } from 'react';
 
-// ---------- Routing (hash based, works on GitHub Pages without server config) ----------
+// Routing (hash based, works on GitHub Pages without server config)
 export type Route =
   | { page: 'home' }
   | { page: 'tree'; id: number | null; branch: number | null }
@@ -35,14 +35,11 @@ export function useHashRoute(): Route {
   return route;
 }
 
-export function navigate(to: string, replace = false) {
-  if (replace) {
-    history.replaceState(null, '', to);
-    window.dispatchEvent(new HashChangeEvent('hashchange'));
-  } else window.location.hash = to.replace(/^#/, '');
+export function navigate(to: string) {
+  window.location.hash = to.replace(/^#/, '');
 }
 
-// ---------- Persistent state ----------
+// Persistent state
 export function useStored<T>(key: string, initial: T): [T, (v: T) => void] {
   const [value, setValue] = useState<T>(() => {
     try {
@@ -71,7 +68,7 @@ export function useMediaQuery(q: string): boolean {
   return m;
 }
 
-// ---------- App-wide context ----------
+// App-wide context
 export interface AppState {
   meId: number | null;
   setMe: (id: number | null) => void;

@@ -94,3 +94,9 @@ function searchInOrder(f: Family, tokens: Token[]): SearchHit[] {
   }
   return hits;
 }
+
+/** Example queries offered under the search field; each must find someone (see lib.test.ts). */
+export const SEARCH_EXAMPLES = {
+  hy: ['Արսեն Սամվելի', 'Հարություն', 'Գագիկ Արամայիսի', 'Hovhannes'],
+  en: ['Arsen Samvel', 'Harutyun', 'Gagik Aramayis', 'Հովհաննես'],
+};

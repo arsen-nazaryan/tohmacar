@@ -27,7 +27,11 @@ export function PersonPanel({ id, onSelect, onClose, showTreeLink }: Props) {
   const [mini, setMini] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
 
-  useEffect(() => { scrollRef.current?.scrollTo({ top: 0 }); headingRef.current?.focus({ preventScroll: true }); }, [id]);
+  useEffect(() => {
+    setMini(false);
+    scrollRef.current?.scrollTo({ top: 0 });
+    headingRef.current?.focus({ preventScroll: true });
+  }, [id]);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape' && !document.querySelector('.palette')) onClose(); };
     window.addEventListener('keydown', onKey);
@@ -54,7 +58,7 @@ export function PersonPanel({ id, onSelect, onClose, showTreeLink }: Props) {
   return (
     <aside className={`panel ${mini ? 'mini' : ''}`} style={{ ['--c' as string]: branchColor(p) }} aria-labelledby="panel-title">
       <div className="panel-head">
-        <button className="sheet-handle" onClick={() => setMini((m) => !m)} aria-label={i18n.name(p)} aria-expanded={!mini} />
+        <button className="sheet-handle" onClick={() => setMini((m) => !m)} aria-label={t.sheetToggle} aria-expanded={!mini} />
         <button className="icon-btn panel-close" onClick={onClose} aria-label={t.close}><IconX /></button>
         <div className="panel-kicker">
           <span className="tag"><span className="dot" style={{ background: branchColor(p) }} />{branchLabel(family, p, i18n)}</span>

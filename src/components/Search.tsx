@@ -2,13 +2,12 @@ import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'rea
 import { genitive } from '../lib/armenian';
 import { ancestors, family, ROMAN, type Person } from '../lib/family';
 import { branchLabel, useI18n } from '../lib/i18n';
-import { search } from '../lib/search';
-import { useApp } from '../hooks/useApp';
+import { search, SEARCH_EXAMPLES as EXAMPLES } from '../lib/search';
+import { useApp, useMediaQuery } from '../hooks/useApp';
 import { IconSearch, IconX } from './Icons';
 
 export const branchColor = (p: Person) => (p.branch === null ? 'var(--trunk)' : `var(--b${p.branch})`);
 
-const EXAMPLES = { hy: ['Արսեն Սամվելի', 'Հարություն', 'Գագիկ Արամայիսի', 'Hovhannes'], en: ['Arsen Samvel', 'Harutyun', 'Gagik Aramayis', 'Հովհաննես'] };
 
 interface Props {
   variant?: 'hero' | 'compact';
@@ -24,6 +23,7 @@ export function SearchBox({ variant = 'hero', autoFocus, inline, placeholder, on
   const i18n = useI18n();
   const { t, lang } = i18n;
   const { meId } = useApp();
+  const narrow = useMediaQuery('(max-width: 480px)');
   const [q, setQ] = useState('');
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
@@ -67,7 +67,7 @@ export function SearchBox({ variant = 'hero', autoFocus, inline, placeholder, on
           aria-controls={listId}
           aria-autocomplete="list"
           aria-activedescendant={show && hits[active] ? `${listId}-${active}` : undefined}
-          placeholder={placeholder ?? t.searchPlaceholder}
+          placeholder={placeholder ?? (narrow ? t.searchPlaceholderShort : t.searchPlaceholder)}
           value={q}
           autoComplete="off"
           spellCheck={false}
@@ -77,7 +77,7 @@ export function SearchBox({ variant = 'hero', autoFocus, inline, placeholder, on
           onKeyDown={onKey}
         />
         {q && (
-          <button className="icon-btn search-clear" aria-label={t.close} onClick={() => { setQ(''); inputRef.current?.focus(); }}>
+          <button className="icon-btn search-clear" aria-label={t.clear} onClick={() => { setQ(''); inputRef.current?.focus(); }}>
             <IconX />
           </button>
         )}

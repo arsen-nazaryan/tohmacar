@@ -52,7 +52,7 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
   insetsRef.current = insets;
   const fittedRef = useRef(false);
 
-  // ---------- zoom behaviour (a layout effect, so it exists before the first fit below) ----------
+  // A layout effect, so the zoom behaviour exists before the first fit below.
   useLayoutEffect(() => {
     const svg = select(svgRef.current!);
     const z = zoom<SVGSVGElement, unknown>()
@@ -123,7 +123,6 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
     fit(false);
     if (selectedId !== null) setTimeout(() => focus(selectedId, true), 250);
     else if (branch !== null) setTimeout(() => focusBranch(branch), 250);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // Selecting someone (search, panel links) brings them into view.
@@ -140,7 +139,6 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
     return () => ro.disconnect();
   }, [fit]);
 
-  // ---------- highlighting ----------
   const on = useMemo(() => {
     if (selectedId === null) return null;
     const s = lineageIds(family, selectedId);
@@ -151,16 +149,20 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
   const isOff = (p: Person) => (branch !== null && p.branch !== null && p.branch !== branch) || (gen !== null && p.gen !== gen && p.gen > 1);
 
   // Shrink a label only if it would overflow its pill (long Latin names).
+  // Measured again once the web fonts have loaded, since widths change then.
   useLayoutEffect(() => {
-    gRef.current?.querySelectorAll<SVGTextElement>('text[data-w]').forEach((t) => {
+    const fitLabels = () => gRef.current?.querySelectorAll<SVGTextElement>('text[data-w]').forEach((t) => {
       t.removeAttribute('textLength');
       const max = +t.dataset.w!;
       if (t.getComputedTextLength() > max) { t.setAttribute('textLength', String(max)); t.setAttribute('lengthAdjust', 'spacingAndGlyphs'); }
     });
+    fitLabels();
+    let live = true;
+    document.fonts?.ready.then(() => { if (live) fitLabels(); });
+    return () => { live = false; };
   }, [i18n.lang]);
 
   const root = family.byId.get(family.rootId)!;
-  const roman = (g: number) => ROMAN[g];
 
   return (
     <svg ref={svgRef} className="tree-svg" role="img" aria-label={i18n.t.navTree}>
@@ -202,11 +204,10 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
           {/* generation labels in the empty top wedge */}
           {[3, 4, 5, 6, 7, 8].map((g) => (
             <g key={g} className="gen-ring-label" textAnchor="middle">
-              <text y={-RING[g] - 0.6} fontSize="6" fontWeight="300">{roman(g)}</text>
+              <text y={-RING[g] - 0.6} fontSize="6" fontWeight="300">{ROMAN[g]}</text>
               <text y={-RING[g] + 4.6} fontSize="3.1" letterSpacing="0.4">{i18n.t.genShort.toLocaleUpperCase(i18n.lang === 'hy' ? 'hy' : 'en')}</text>
             </g>
           ))}
-          {/* links */}
           {family.people.filter((p) => p.parentId !== null).map((p) => {
             const parent = family.byId.get(p.parentId!)!;
             const color = parent.gen <= 2 ? 'var(--trunk)' : `var(--b${parent.branch})`;
@@ -214,15 +215,13 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
             const cls = ['t-link', on?.has(p.id) && on.has(parent.id) ? 'on' : '', mine?.has(p.id) ? 'me-path' : '', isOff(p) ? 'off' : ''].join(' ');
             return <path key={p.id} className={cls} d={linkPath(family, layout, parent.id, p.id)} stroke={color} strokeWidth={w} strokeOpacity={0.85} />;
           })}
-          {/* the root */}
-          <g className={`t-node ${on?.has(root.id) ? 'on' : ''} ${selectedId === root.id ? 'sel' : ''}`} onClick={() => onSelect(root.id)} role="button" aria-label={i18n.name(root)}>
+          <g className={`t-node ${on?.has(root.id) ? 'on' : ''} ${selectedId === root.id ? 'sel' : ''}`} onClick={() => onSelect(root.id)}>
             <title>{`${i18n.name(root)} (${root.year})`}</title>
             <circle r={MEDALLION_R} fill="var(--trunk)" stroke="var(--gold)" strokeWidth={1.6} />
             <circle r={MEDALLION_R - 3} fill="none" stroke="var(--gold)" strokeWidth={0.4} />
             <text y={-3} textAnchor="middle" dominantBaseline="central" fontSize="7" fontWeight="700" fill="var(--bg)" letterSpacing="0.4">{i18n.name(root)}</text>
             <text y={6} textAnchor="middle" dominantBaseline="central" fontSize="5" fontWeight="300" fill="var(--gold)" letterSpacing="1">{root.year}</text>
           </g>
-          {/* people */}
           {family.people.filter((p) => p.gen > 1).map((p) => {
             const n = layout.nodes.get(p.id)!;
             const L = PILL_L[p.gen];
@@ -232,7 +231,7 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
             const label = i18n.name(p);
             return (
               <g key={p.id} className={cls} transform={`translate(${n.x.toFixed(2)} ${n.y.toFixed(2)}) rotate(${n.rot.toFixed(2)})`}
-                onClick={() => onSelect(p.id)} role="button" aria-label={`${label}, ${lineageText(family, p, i18n)}`}>
+                onClick={() => onSelect(p.id)}>
                 <title>{`${label}${p.year ? ` (${p.year})` : ''} — ${lineageText(family, p, i18n)}`}</title>
                 <rect x={-L / 2} y={-T / 2} width={L} height={T} rx={T / 2} fill={c.fill} stroke={c.stroke} strokeWidth={p.gen <= 4 ? 0.6 : 0.45} />
                 {p.year ? (

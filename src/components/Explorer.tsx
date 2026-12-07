@@ -84,7 +84,7 @@ export function Explorer({ id, branch: initialBranch }: { id: number | null; bra
         <button className="icon-btn" onClick={() => controls.current?.zoomBy(1 / 1.5)} aria-label={t.zoomOut} title={t.zoomOut}><IconMinus /></button>
         <button className="icon-btn" onClick={() => controls.current?.fit()} aria-label={t.resetView} title={t.resetView}><IconFit /></button>
         {meId !== null && (
-          <button className="icon-btn" onClick={() => select(meId)} aria-label={t.findMe} title={t.findMe} style={{ color: 'var(--gold)' }}><IconTarget /></button>
+          <button className="icon-btn" onClick={() => { if (selected === meId) controls.current?.focus(meId); else select(meId); }} aria-label={t.findMe} title={t.findMe} style={{ color: 'var(--gold)' }}><IconTarget /></button>
         )}
       </div>
 
