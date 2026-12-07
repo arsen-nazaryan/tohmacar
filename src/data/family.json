@@ -1,0 +1,1617 @@
+{
+ "updated": "2026-12-07",
+ "people": [
+  {
+   "id": 0,
+   "name": "ՇԱՀԲԱԶ",
+   "year": 1780,
+   "parent": null,
+   "order": 0
+  },
+  {
+   "id": 1,
+   "name": "ԱԶԻԶ",
+   "year": 1817,
+   "parent": 0,
+   "order": 3
+  },
+  {
+   "id": 2,
+   "name": "ԹՈՎՄԱՍ",
+   "year": 1803,
+   "parent": 0,
+   "order": 1
+  },
+  {
+   "id": 3,
+   "name": "ՊԵՏՐՈՍ",
+   "year": 1814,
+   "parent": 0,
+   "order": 2
+  },
+  {
+   "id": 4,
+   "name": "ՇԱՀԻՆ",
+   "year": 1805,
+   "parent": 0,
+   "order": 0
+  },
+  {
+   "id": 5,
+   "name": "ՂԱԶԱՐ",
+   "year": 1835,
+   "parent": 4,
+   "order": 2
+  },
+  {
+   "id": 6,
+   "name": "ԳՐԻԳՈՐ",
+   "year": 1838,
+   "parent": 4,
+   "order": 1
+  },
+  {
+   "id": 7,
+   "name": "ՄՈՒՍԱԽԱՆ",
+   "year": 1840,
+   "parent": 4,
+   "order": 0
+  },
+  {
+   "id": 8,
+   "name": "ՆԱԶԱՐ",
+   "year": 1844,
+   "parent": 4,
+   "order": 3
+  },
+  {
+   "id": 9,
+   "name": "ՀԱՐՈՒԹՅՈՒՆ",
+   "year": 1846,
+   "parent": 4,
+   "order": 4
+  },
+  {
+   "id": 10,
+   "name": "ՀԱԿՈԲ",
+   "parent": 8,
+   "order": 1
+  },
+  {
+   "id": 11,
+   "name": "ԳԵՎՈՐԳ",
+   "parent": 8,
+   "order": 0
+  },
+  {
+   "id": 12,
+   "name": "ԵՓՐԵՄ",
+   "parent": 5,
+   "order": 3
+  },
+  {
+   "id": 13,
+   "name": "ԽԱՉԱՏՈՒՐ",
+   "parent": 5,
+   "order": 2
+  },
+  {
+   "id": 14,
+   "name": "ՍՈՒՄԲԱՏ",
+   "parent": 5,
+   "order": 1
+  },
+  {
+   "id": 15,
+   "name": "ԼԵՎՈՆ",
+   "parent": 5,
+   "order": 0
+  },
+  {
+   "id": 16,
+   "name": "ԵՂՈ",
+   "parent": 6,
+   "order": 0
+  },
+  {
+   "id": 17,
+   "name": "ՍՏԵՓԱՆ",
+   "parent": 7,
+   "order": 0
+  },
+  {
+   "id": 18,
+   "name": "ՏԱՐՍԱՅԻՉ",
+   "parent": 8,
+   "order": 2
+  },
+  {
+   "id": 19,
+   "name": "ՌՈՒԲԵՆ",
+   "parent": 8,
+   "order": 3
+  },
+  {
+   "id": 20,
+   "name": "ԼԻՊԱՐԻԴ",
+   "parent": 8,
+   "order": 4
+  },
+  {
+   "id": 21,
+   "name": "ԽՆԿՈ",
+   "parent": 9,
+   "order": 0
+  },
+  {
+   "id": 22,
+   "name": "ՄԱՐԿՈՍ",
+   "parent": 9,
+   "order": 1
+  },
+  {
+   "id": 23,
+   "name": "ՄԿՐՏԻՉ",
+   "parent": 9,
+   "order": 2
+  },
+  {
+   "id": 24,
+   "name": "ԿԱՐԱՊԵՏ",
+   "parent": 10,
+   "order": 2
+  },
+  {
+   "id": 25,
+   "name": "ԳԱՐԵԳԻՆ",
+   "parent": 10,
+   "order": 3
+  },
+  {
+   "id": 26,
+   "name": "ՇԱՀԵՆ",
+   "parent": 10,
+   "order": 4
+  },
+  {
+   "id": 27,
+   "name": "ՎԱՆՈՒՇ",
+   "parent": 20,
+   "order": 0
+  },
+  {
+   "id": 28,
+   "name": "ԳՐԻՇԱ",
+   "parent": 20,
+   "order": 1
+  },
+  {
+   "id": 29,
+   "name": "ՆՈՅԵՄԲԵՐ",
+   "parent": 20,
+   "order": 2
+  },
+  {
+   "id": 30,
+   "name": "ԲԱԲԿԵՆ",
+   "parent": 20,
+   "order": 3
+  },
+  {
+   "id": 31,
+   "name": "ՀՈԳՍԵՆ",
+   "parent": 20,
+   "order": 4
+  },
+  {
+   "id": 32,
+   "name": "ՍՈՒՐԵՆ",
+   "parent": 21,
+   "order": 0
+  },
+  {
+   "id": 33,
+   "name": "ՍԵՆԻԿ",
+   "parent": 21,
+   "order": 1
+  },
+  {
+   "id": 34,
+   "name": "ՎԱՀՐԱՄ",
+   "parent": 21,
+   "order": 2
+  },
+  {
+   "id": 35,
+   "name": "ՕՀԱՆ",
+   "parent": 21,
+   "order": 3
+  },
+  {
+   "id": 36,
+   "name": "ԱՂՎԱՆ",
+   "parent": 21,
+   "order": 4
+  },
+  {
+   "id": 37,
+   "name": "ԱՐԱՐԱՏ",
+   "parent": 22,
+   "order": 0
+  },
+  {
+   "id": 38,
+   "name": "ԱՐՏՈՒՇ",
+   "parent": 22,
+   "order": 1
+  },
+  {
+   "id": 39,
+   "name": "ՀԱՐՈՒԹ",
+   "parent": 22,
+   "order": 2
+  },
+  {
+   "id": 40,
+   "name": "ՍՈՍ",
+   "parent": 22,
+   "order": 3
+  },
+  {
+   "id": 41,
+   "name": "ՍԱՐԳԻՍ",
+   "parent": 23,
+   "order": 0
+  },
+  {
+   "id": 42,
+   "name": "ԽԻԿԱՐ",
+   "parent": 23,
+   "order": 1
+  },
+  {
+   "id": 43,
+   "name": "ԽՈՐԵՆ",
+   "parent": 23,
+   "order": 2
+  },
+  {
+   "id": 44,
+   "name": "ՄԵԽԱԿ",
+   "parent": 23,
+   "order": 3
+  },
+  {
+   "id": 45,
+   "name": "ԿԱՐԱՊԵՏ",
+   "parent": 23,
+   "order": 4
+  },
+  {
+   "id": 46,
+   "name": "ԹԵՎՈՍ",
+   "parent": 10,
+   "order": 1
+  },
+  {
+   "id": 47,
+   "name": "ԱԼԵՔՍԱՆ",
+   "parent": 10,
+   "order": 0
+  },
+  {
+   "id": 48,
+   "name": "ՍՈՒՔԻԱՍ",
+   "parent": 11,
+   "order": 2
+  },
+  {
+   "id": 50,
+   "name": "ԱՐՇԱՄ",
+   "parent": 11,
+   "order": 1
+  },
+  {
+   "id": 51,
+   "name": "ԱՆՏՈՆ",
+   "parent": 11,
+   "order": 0
+  },
+  {
+   "id": 52,
+   "name": "ԳՐԻԳՈՐ",
+   "parent": 12,
+   "order": 1
+  },
+  {
+   "id": 53,
+   "name": "ԿԱՐԱՊԵՏ",
+   "parent": 12,
+   "order": 0
+  },
+  {
+   "id": 54,
+   "name": "ԳԵՎՈՐԳ",
+   "parent": 13,
+   "order": 0
+  },
+  {
+   "id": 55,
+   "name": "ՆԵՐՍԵՍ",
+   "parent": 15,
+   "order": 3
+  },
+  {
+   "id": 56,
+   "name": "ՍԵԴՈ",
+   "parent": 15,
+   "order": 2
+  },
+  {
+   "id": 57,
+   "name": "ՄԻԽԱՅԻԼ",
+   "parent": 15,
+   "order": 1
+  },
+  {
+   "id": 58,
+   "name": "ՀՈՎՀԱՆՆԵՍ",
+   "parent": 15,
+   "order": 0
+  },
+  {
+   "id": 59,
+   "name": "ԱՐԱՄԱՅԻՍ",
+   "parent": 16,
+   "order": 2
+  },
+  {
+   "id": 60,
+   "name": "ՄԵԼԻՔՍԵԹ",
+   "parent": 16,
+   "order": 1
+  },
+  {
+   "id": 61,
+   "name": "ԲԱԳՐԱՏ",
+   "parent": 16,
+   "order": 0
+  },
+  {
+   "id": 62,
+   "name": "ՍԵՐԳՈ",
+   "parent": 17,
+   "order": 1
+  },
+  {
+   "id": 63,
+   "name": "ԿԱՐԱՊԵՏ",
+   "parent": 17,
+   "order": 0
+  },
+  {
+   "id": 64,
+   "name": "ԿԱՆԻԲԱԼ",
+   "parent": 62,
+   "order": 0
+  },
+  {
+   "id": 65,
+   "name": "ՀՈՒՍԻԿ",
+   "parent": 62,
+   "order": 1
+  },
+  {
+   "id": 66,
+   "name": "ԹԵԼՄԱՆ",
+   "parent": 62,
+   "order": 2
+  },
+  {
+   "id": 67,
+   "name": "ՀԱՄԱՅԱԿ",
+   "parent": 61,
+   "order": 0
+  },
+  {
+   "id": 68,
+   "name": "ՌԱԶՄԻԿ",
+   "parent": 60,
+   "order": 0
+  },
+  {
+   "id": 69,
+   "name": "ՀԵՆՐԻԿ",
+   "parent": 59,
+   "order": 0
+  },
+  {
+   "id": 70,
+   "name": "ԲԵՆԻԿ",
+   "parent": 58,
+   "order": 0
+  },
+  {
+   "id": 71,
+   "name": "ԱՐՏՈՒՇ",
+   "parent": 58,
+   "order": 1
+  },
+  {
+   "id": 72,
+   "name": "ՀԱՅԿԱԶ",
+   "parent": 58,
+   "order": 2
+  },
+  {
+   "id": 73,
+   "name": "ՊԱՎԵԼ",
+   "parent": 57,
+   "order": 0
+  },
+  {
+   "id": 74,
+   "name": "ՀԵՆՐԻԿ",
+   "parent": 56,
+   "order": 0
+  },
+  {
+   "id": 75,
+   "name": "ԱՐԱՄԱՅԻՍ",
+   "parent": 54,
+   "order": 0
+  },
+  {
+   "id": 76,
+   "name": "ՊԱՐԳԵՎ",
+   "parent": 50,
+   "order": 1
+  },
+  {
+   "id": 77,
+   "name": "ՍԵՐՈԺ",
+   "parent": 50,
+   "order": 2
+  },
+  {
+   "id": 78,
+   "name": "ԺՈՐԱ",
+   "parent": 50,
+   "order": 3
+  },
+  {
+   "id": 79,
+   "name": "ՍԱՄՎԵԼ",
+   "parent": 50,
+   "order": 4
+  },
+  {
+   "id": 80,
+   "name": "ԼԱՎՐԵՆՏ",
+   "parent": 48,
+   "order": 0
+  },
+  {
+   "id": 81,
+   "name": "ՍՏԵՓԱՆ",
+   "parent": 48,
+   "order": 1
+  },
+  {
+   "id": 82,
+   "name": "ԳԱՎՐՈՒՇ",
+   "parent": 48,
+   "order": 2
+  },
+  {
+   "id": 83,
+   "name": "ԳԵՎՈՐԳ",
+   "parent": 48,
+   "order": 3
+  },
+  {
+   "id": 84,
+   "name": "ԴԱԴԻԿ",
+   "parent": 48,
+   "order": 4
+  },
+  {
+   "id": 85,
+   "name": "ՎԱՂԻՆԱԿ",
+   "parent": 47,
+   "order": 0
+  },
+  {
+   "id": 86,
+   "name": "ՌԱՖԻԿ",
+   "parent": 47,
+   "order": 1
+  },
+  {
+   "id": 87,
+   "name": "ԽԱՉԻԿ",
+   "parent": 25,
+   "order": 0
+  },
+  {
+   "id": 88,
+   "name": "ՎԱՉԻԿ",
+   "parent": 25,
+   "order": 1
+  },
+  {
+   "id": 89,
+   "name": "ԹԵՎՈՍ",
+   "parent": 26,
+   "order": 0
+  },
+  {
+   "id": 90,
+   "name": "ՎԱՐԴԱՆ",
+   "parent": 26,
+   "order": 1
+  },
+  {
+   "id": 91,
+   "name": "ԱԲՈՎ",
+   "parent": 26,
+   "order": 2
+  },
+  {
+   "id": 92,
+   "name": "ՌԱՖԻԿ",
+   "parent": 27,
+   "order": 0
+  },
+  {
+   "id": 94,
+   "name": "ՀԱՅԿՈ",
+   "parent": 27,
+   "order": 1
+  },
+  {
+   "id": 95,
+   "name": "ԵՐՎԱՆԴ",
+   "parent": 27,
+   "order": 2
+  },
+  {
+   "id": 96,
+   "name": "ՏԻԳՐԱՆ",
+   "parent": 30,
+   "order": 0
+  },
+  {
+   "id": 97,
+   "name": "ԷԴԻԿ",
+   "parent": 31,
+   "order": 0
+  },
+  {
+   "id": 98,
+   "name": "ՎԱՂԻՆԱԿ",
+   "parent": 33,
+   "order": 0
+  },
+  {
+   "id": 99,
+   "name": "ԱՂԱՍԻ",
+   "parent": 33,
+   "order": 1
+  },
+  {
+   "id": 100,
+   "name": "ԳՐԻԳՈՐ",
+   "parent": 33,
+   "order": 2
+  },
+  {
+   "id": 101,
+   "name": "ՍԱՇԱ",
+   "parent": 34,
+   "order": 0
+  },
+  {
+   "id": 102,
+   "name": "ՇՈՒՐԻԿ",
+   "parent": 34,
+   "order": 1
+  },
+  {
+   "id": 103,
+   "name": "ՕՆԻԿ",
+   "parent": 35,
+   "order": 0
+  },
+  {
+   "id": 104,
+   "name": "ԳՈՒՐԳԵՆ",
+   "parent": 37,
+   "order": 0
+  },
+  {
+   "id": 105,
+   "name": "ԳԱԳԻԿ",
+   "parent": 37,
+   "order": 1
+  },
+  {
+   "id": 106,
+   "name": "ԽԱՉԻԿ",
+   "parent": 38,
+   "order": 0
+  },
+  {
+   "id": 107,
+   "name": "ՇԱՎԱՐՇ",
+   "parent": 38,
+   "order": 1
+  },
+  {
+   "id": 108,
+   "name": "ՍԱՄՎԵԼ",
+   "parent": 38,
+   "order": 2
+  },
+  {
+   "id": 109,
+   "name": "ՍԵՐՈԺ",
+   "parent": 40,
+   "order": 0
+  },
+  {
+   "id": 110,
+   "name": "ՌՈՒԲԻԿ",
+   "parent": 40,
+   "order": 1
+  },
+  {
+   "id": 111,
+   "name": "ԶԱԼՅԱՆ",
+   "parent": 43,
+   "order": 0
+  },
+  {
+   "id": 112,
+   "name": "ԶՈՐԻԿ",
+   "parent": 43,
+   "order": 1
+  },
+  {
+   "id": 113,
+   "name": "ՌԱՖԻԿ",
+   "parent": 43,
+   "order": 2
+  },
+  {
+   "id": 114,
+   "name": "ԳԱՐՍԵՎԱՆ",
+   "parent": 45,
+   "order": 0
+  },
+  {
+   "id": 115,
+   "name": "ՀԱՅԿԱԶ",
+   "parent": 45,
+   "order": 1
+  },
+  {
+   "id": 116,
+   "name": "ՍԵՐՈԺ",
+   "parent": 54,
+   "order": 1
+  },
+  {
+   "id": 117,
+   "name": "ԺՈՐԱ",
+   "parent": 54,
+   "order": 2
+  },
+  {
+   "id": 118,
+   "name": "ՎԻԿՏՈՐ",
+   "parent": 53,
+   "order": 0
+  },
+  {
+   "id": 119,
+   "name": "ԱԼՅՈՇԱ",
+   "parent": 53,
+   "order": 1
+  },
+  {
+   "id": 120,
+   "name": "ԱՐԱՄԱՅԻՍ",
+   "parent": 50,
+   "order": 0
+  },
+  {
+   "id": 121,
+   "name": "ԱՇՈՏ",
+   "parent": 68,
+   "order": 0
+  },
+  {
+   "id": 122,
+   "name": "ԱՐԱ",
+   "parent": 68,
+   "order": 1
+  },
+  {
+   "id": 123,
+   "name": "ԱՐԱՄԱՅԻՍ",
+   "parent": 69,
+   "order": 0
+  },
+  {
+   "id": 124,
+   "name": "ԱՐՏՅՈՄ",
+   "parent": 69,
+   "order": 1
+  },
+  {
+   "id": 125,
+   "name": "ՍՄԲԱՏ",
+   "parent": 70,
+   "order": 0
+  },
+  {
+   "id": 126,
+   "name": "ՄԻՔԱՅԵԼ",
+   "parent": 70,
+   "order": 1
+  },
+  {
+   "id": 127,
+   "name": "ԼԵՎՈՆ",
+   "parent": 71,
+   "order": 0
+  },
+  {
+   "id": 128,
+   "name": "ՀՐԱՉ",
+   "parent": 72,
+   "order": 0
+  },
+  {
+   "id": 129,
+   "name": "ՀՈՎՀԱՆՆԵՍ",
+   "parent": 72,
+   "order": 1
+  },
+  {
+   "id": 130,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 73,
+   "order": 0
+  },
+  {
+   "id": 131,
+   "name": "ՄԵԽԱԿ",
+   "parent": 73,
+   "order": 1
+  },
+  {
+   "id": 132,
+   "name": "ԳԱԳԻԿ",
+   "parent": 75,
+   "order": 0
+  },
+  {
+   "id": 133,
+   "name": "ԱՐՏԱԿ",
+   "parent": 75,
+   "order": 1
+  },
+  {
+   "id": 134,
+   "name": "ԳԵՎՈՐԳ",
+   "parent": 116,
+   "order": 0
+  },
+  {
+   "id": 135,
+   "name": "ԿԱՐԵՆ",
+   "parent": 117,
+   "order": 0
+  },
+  {
+   "id": 136,
+   "name": "ԳԱԳԻԿ",
+   "parent": 120,
+   "order": 0
+  },
+  {
+   "id": 137,
+   "name": "ԱՐՄԵՆ",
+   "parent": 76,
+   "order": 0
+  },
+  {
+   "id": 138,
+   "name": "ԴԱՎԻԹ",
+   "parent": 76,
+   "order": 1
+  },
+  {
+   "id": 139,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 77,
+   "order": 0
+  },
+  {
+   "id": 140,
+   "name": "ԱՐՄԱՆ",
+   "parent": 77,
+   "order": 1
+  },
+  {
+   "id": 141,
+   "name": "ԿԱՐԵՆ",
+   "parent": 78,
+   "order": 0
+  },
+  {
+   "id": 142,
+   "name": "ԼԵՎՈՆ",
+   "parent": 79,
+   "order": 0
+  },
+  {
+   "id": 143,
+   "name": "ԱՐՍԵՆ",
+   "parent": 79,
+   "order": 1
+  },
+  {
+   "id": 144,
+   "name": "ՄՀԵՐ",
+   "parent": 80,
+   "order": 0
+  },
+  {
+   "id": 145,
+   "name": "ԱՐԱՅԻԿ",
+   "parent": 81,
+   "order": 0
+  },
+  {
+   "id": 146,
+   "name": "ԳՈՌ",
+   "parent": 82,
+   "order": 0
+  },
+  {
+   "id": 147,
+   "name": "ԱՆՏՈՆ",
+   "parent": 82,
+   "order": 1
+  },
+  {
+   "id": 148,
+   "name": "ՍՈՒՔԻԱՍ",
+   "parent": 84,
+   "order": 0
+  },
+  {
+   "id": 149,
+   "name": "ՍԱՐԳԻՍ",
+   "parent": 84,
+   "order": 1
+  },
+  {
+   "id": 150,
+   "name": "ՀԱԿՈԲ",
+   "parent": 86,
+   "order": 0
+  },
+  {
+   "id": 151,
+   "name": "ՀՐԱՆՏ",
+   "parent": 86,
+   "order": 1
+  },
+  {
+   "id": 152,
+   "name": "ԱԼԵՔՍԱՆ",
+   "parent": 86,
+   "order": 2
+  },
+  {
+   "id": 153,
+   "name": "ԱՐԱՄ",
+   "parent": 87,
+   "order": 0
+  },
+  {
+   "id": 154,
+   "name": "ԴԱՎԻԹ",
+   "parent": 87,
+   "order": 1
+  },
+  {
+   "id": 155,
+   "name": "ԷԴԳԱՐ",
+   "parent": 89,
+   "order": 0
+  },
+  {
+   "id": 156,
+   "name": "ԼԵՎՈՆ",
+   "parent": 89,
+   "order": 1
+  },
+  {
+   "id": 157,
+   "name": "ԱՐՍԵՆ",
+   "parent": 90,
+   "order": 0
+  },
+  {
+   "id": 158,
+   "name": "ՆԱՐԵԿ",
+   "parent": 90,
+   "order": 1
+  },
+  {
+   "id": 159,
+   "name": "ՇԱՀԵՆ",
+   "parent": 91,
+   "order": 0
+  },
+  {
+   "id": 160,
+   "name": "ԱՐՄԱՆ",
+   "parent": 91,
+   "order": 1
+  },
+  {
+   "id": 161,
+   "name": "ԱՐԱՅԻԿ",
+   "parent": 94,
+   "order": 0
+  },
+  {
+   "id": 162,
+   "name": "ԳՐԻՇԱ",
+   "parent": 96,
+   "order": 0
+  },
+  {
+   "id": 163,
+   "name": "ԳԵՎՈՐԳ",
+   "parent": 96,
+   "order": 1
+  },
+  {
+   "id": 164,
+   "name": "ԿՈՐՅՈՒՆ",
+   "parent": 99,
+   "order": 0
+  },
+  {
+   "id": 165,
+   "name": "ՎԱԶԳԵՆ",
+   "parent": 99,
+   "order": 1
+  },
+  {
+   "id": 166,
+   "name": "ՍՈՒՐԵՆ",
+   "parent": 100,
+   "order": 0
+  },
+  {
+   "id": 167,
+   "name": "ՍԵՅՐԱՆ",
+   "parent": 100,
+   "order": 1
+  },
+  {
+   "id": 168,
+   "name": "ՎԻՏԱԼԻԿ",
+   "parent": 101,
+   "order": 0
+  },
+  {
+   "id": 169,
+   "name": "ՍԼԱՎԻԿ",
+   "parent": 101,
+   "order": 1
+  },
+  {
+   "id": 170,
+   "name": "ՎԱՀՐԱՄ",
+   "parent": 102,
+   "order": 0
+  },
+  {
+   "id": 171,
+   "name": "ԱՇՈՏ",
+   "parent": 102,
+   "order": 1
+  },
+  {
+   "id": 172,
+   "name": "ՊԵՏՅԱ",
+   "parent": 102,
+   "order": 2
+  },
+  {
+   "id": 173,
+   "name": "ՀՈՎԻԿ",
+   "parent": 103,
+   "order": 0
+  },
+  {
+   "id": 174,
+   "name": "ԱՐՏԱԿ",
+   "parent": 104,
+   "order": 0
+  },
+  {
+   "id": 175,
+   "name": "ԱՐՄԵՆ",
+   "parent": 106,
+   "order": 0
+  },
+  {
+   "id": 176,
+   "name": "ԱՐՍԵՆ",
+   "parent": 106,
+   "order": 1
+  },
+  {
+   "id": 177,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 106,
+   "order": 2
+  },
+  {
+   "id": 178,
+   "name": "ՀԱՐՈՒԹ",
+   "parent": 107,
+   "order": 0
+  },
+  {
+   "id": 179,
+   "name": "ՀԱԿՈԲ",
+   "parent": 107,
+   "order": 1
+  },
+  {
+   "id": 180,
+   "name": "ԱՐՍԵՆ",
+   "parent": 109,
+   "order": 0
+  },
+  {
+   "id": 181,
+   "name": "ՄՀԵՐ",
+   "parent": 110,
+   "order": 0
+  },
+  {
+   "id": 182,
+   "name": "ԴԱՎԻԹ",
+   "parent": 110,
+   "order": 1
+  },
+  {
+   "id": 183,
+   "name": "ԿԱՄՈ",
+   "parent": 112,
+   "order": 0
+  },
+  {
+   "id": 184,
+   "name": "ԳԱՐԻԿ",
+   "parent": 112,
+   "order": 1
+  },
+  {
+   "id": 185,
+   "name": "ԽՈՐԵՆ",
+   "parent": 113,
+   "order": 0
+  },
+  {
+   "id": 186,
+   "name": "ԿԱՐԵՆ",
+   "parent": 113,
+   "order": 1
+  },
+  {
+   "id": 187,
+   "name": "ՎԱՆԻԿ",
+   "parent": 114,
+   "order": 0
+  },
+  {
+   "id": 188,
+   "name": "ԱՆԴՐԱՆԻԿ",
+   "parent": 114,
+   "order": 1
+  },
+  {
+   "id": 189,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 114,
+   "order": 2
+  },
+  {
+   "id": 190,
+   "name": "ԿԱՐԵՆ",
+   "parent": 115,
+   "order": 0
+  },
+  {
+   "id": 191,
+   "name": "ՄԱՅԻՍ",
+   "parent": 115,
+   "order": 1
+  },
+  {
+   "id": 192,
+   "name": "ՀԵՆՐԻԿ",
+   "parent": 123,
+   "order": 0
+  },
+  {
+   "id": 193,
+   "name": "ՍԱՄՎԵԼ",
+   "parent": 122,
+   "order": 0
+  },
+  {
+   "id": 194,
+   "name": "ՊԱՐԳԵՎ",
+   "parent": 121,
+   "order": 0
+  },
+  {
+   "id": 195,
+   "name": "ԿԱՐԵՆ",
+   "parent": 124,
+   "order": 0
+  },
+  {
+   "id": 196,
+   "name": "ԱՐՄԵՆ",
+   "parent": 124,
+   "order": 1
+  },
+  {
+   "id": 197,
+   "name": "ԴԱՎԻԹ",
+   "parent": 125,
+   "order": 0
+  },
+  {
+   "id": 198,
+   "name": "ԳՐԻԳՈՐ",
+   "parent": 124,
+   "order": 2
+  },
+  {
+   "id": 199,
+   "name": "ԱՐՄԵՆ",
+   "parent": 126,
+   "order": 0
+  },
+  {
+   "id": 200,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 127,
+   "order": 0
+  },
+  {
+   "id": 201,
+   "name": "ԳԱԳԻԿ",
+   "parent": 128,
+   "order": 0
+  },
+  {
+   "id": 202,
+   "name": "ԱՇՈՏ",
+   "parent": 127,
+   "order": 1
+  },
+  {
+   "id": 203,
+   "name": "ԷՐԻԿ",
+   "parent": 130,
+   "order": 0
+  },
+  {
+   "id": 204,
+   "name": "ԳԵՎՈՐԳ",
+   "parent": 132,
+   "order": 0
+  },
+  {
+   "id": 205,
+   "name": "ԴԱՎԻԹ",
+   "parent": 133,
+   "order": 1
+  },
+  {
+   "id": 206,
+   "name": "ԱՐԱՄ",
+   "parent": 133,
+   "order": 0
+  },
+  {
+   "id": 207,
+   "name": "ՄՀԵՐ",
+   "parent": 133,
+   "order": 2
+  },
+  {
+   "id": 208,
+   "name": "ԷՐԻԿ",
+   "parent": 140,
+   "order": 1
+  },
+  {
+   "id": 209,
+   "name": "ՆԱՐԵԿ",
+   "parent": 140,
+   "order": 0
+  },
+  {
+   "id": 210,
+   "name": "ԳԱՌՆԻԿ",
+   "parent": 141,
+   "order": 0
+  },
+  {
+   "id": 211,
+   "name": "ԱՇՈՏ",
+   "parent": 141,
+   "order": 1
+  },
+  {
+   "id": 212,
+   "name": "ՍԱՄՎԵԼ",
+   "parent": 143,
+   "order": 0
+  },
+  {
+   "id": 213,
+   "name": "ՆԱՐԵԿ",
+   "parent": 143,
+   "order": 1
+  },
+  {
+   "id": 214,
+   "name": "ՍՏՅՈՊԱ",
+   "parent": 145,
+   "order": 0
+  },
+  {
+   "id": 215,
+   "name": "ԴԱՎԻԹ",
+   "parent": 144,
+   "order": 0
+  },
+  {
+   "id": 216,
+   "name": "ԳՐԻԳ",
+   "parent": 146,
+   "order": 0
+  },
+  {
+   "id": 217,
+   "name": "ԳԱՐԻԿ",
+   "parent": 146,
+   "order": 1
+  },
+  {
+   "id": 218,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 150,
+   "order": 0
+  },
+  {
+   "id": 219,
+   "name": "ԳԱՐՈՒՇ",
+   "parent": 147,
+   "order": 0
+  },
+  {
+   "id": 220,
+   "name": "ԱՐՏԱԿ",
+   "parent": 151,
+   "order": 0
+  },
+  {
+   "id": 221,
+   "name": "ԱՐԱ",
+   "parent": 152,
+   "order": 0
+  },
+  {
+   "id": 222,
+   "name": "ԿԱՐԵՆ",
+   "parent": 153,
+   "order": 0
+  },
+  {
+   "id": 223,
+   "name": "ԱԼԻԿ",
+   "parent": 152,
+   "order": 1
+  },
+  {
+   "id": 224,
+   "name": "ՎԱՀԵ",
+   "parent": 153,
+   "order": 1
+  },
+  {
+   "id": 225,
+   "name": "ԳՈՌ",
+   "parent": 154,
+   "order": 0
+  },
+  {
+   "id": 226,
+   "name": "ԴԱՎԻԹ",
+   "parent": 155,
+   "order": 0
+  },
+  {
+   "id": 227,
+   "name": "ԳԱՐԻԿ",
+   "parent": 154,
+   "order": 1
+  },
+  {
+   "id": 228,
+   "name": "ՄԱՐԿ",
+   "parent": 155,
+   "order": 1
+  },
+  {
+   "id": 229,
+   "name": "ԷՐԻԿ",
+   "parent": 156,
+   "order": 0
+  },
+  {
+   "id": 230,
+   "name": "ԴԱՎԻԹ",
+   "parent": 162,
+   "order": 1
+  },
+  {
+   "id": 231,
+   "name": "ՏԻԳՐԱՆ",
+   "parent": 162,
+   "order": 0
+  },
+  {
+   "id": 232,
+   "name": "ԿԱՐԵՆ",
+   "parent": 164,
+   "order": 0
+  },
+  {
+   "id": 233,
+   "name": "ԱՐՄԵՆ",
+   "parent": 164,
+   "order": 1
+  },
+  {
+   "id": 234,
+   "name": "ԱՐՏՅՈՄ",
+   "parent": 165,
+   "order": 0
+  },
+  {
+   "id": 235,
+   "name": "ԱՐՍԵՆ",
+   "parent": 164,
+   "order": 2
+  },
+  {
+   "id": 236,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 165,
+   "order": 1
+  },
+  {
+   "id": 237,
+   "name": "ԵՐԵՄ",
+   "parent": 166,
+   "order": 0
+  },
+  {
+   "id": 238,
+   "name": "ՎԻԳԵՆ",
+   "parent": 167,
+   "order": 1
+  },
+  {
+   "id": 239,
+   "name": "ԳՐԻԳՈՐ",
+   "parent": 167,
+   "order": 0
+  },
+  {
+   "id": 240,
+   "name": "ԽԱՉԻԿ",
+   "parent": 175,
+   "order": 0
+  },
+  {
+   "id": 241,
+   "name": "ԱՐՄԱՆ",
+   "parent": 176,
+   "order": 0
+  },
+  {
+   "id": 242,
+   "name": "ԱՐԱՄ",
+   "parent": 177,
+   "order": 0
+  },
+  {
+   "id": 243,
+   "name": "ԷՐԻԿ",
+   "parent": 176,
+   "order": 1
+  },
+  {
+   "id": 244,
+   "name": "ԱՐՏՅՈՄ",
+   "parent": 178,
+   "order": 0
+  },
+  {
+   "id": 245,
+   "name": "ՇԱՎԱՐՇ",
+   "parent": 179,
+   "order": 0
+  },
+  {
+   "id": 246,
+   "name": "ԴԵՐԵՆ",
+   "parent": 180,
+   "order": 1
+  },
+  {
+   "id": 247,
+   "name": "ԱՐԵՆ",
+   "parent": 180,
+   "order": 0
+  },
+  {
+   "id": 248,
+   "name": "ՏԻԳՐԱՆ",
+   "parent": 181,
+   "order": 0
+  },
+  {
+   "id": 249,
+   "name": "ՀԱՅԿ",
+   "parent": 181,
+   "order": 1
+  },
+  {
+   "id": 250,
+   "name": "ՆԱՐԵԿ",
+   "parent": 182,
+   "order": 0
+  },
+  {
+   "id": 251,
+   "name": "ՌՈՒԲԵՆ",
+   "parent": 181,
+   "order": 2
+  },
+  {
+   "id": 252,
+   "name": "ԱՐՄԱՆ",
+   "parent": 182,
+   "order": 1
+  },
+  {
+   "id": 253,
+   "name": "ԱՐԱՅԻԿ",
+   "parent": 183,
+   "order": 0
+  },
+  {
+   "id": 254,
+   "name": "ՀԱՅԿ",
+   "parent": 183,
+   "order": 2
+  },
+  {
+   "id": 255,
+   "name": "ՀԱՐՈՒԹ",
+   "parent": 183,
+   "order": 1
+  },
+  {
+   "id": 256,
+   "name": "ՀՈՎԻԿ",
+   "parent": 183,
+   "order": 3
+  },
+  {
+   "id": 257,
+   "name": "ԱՐՏՅՈՄ",
+   "parent": 184,
+   "order": 0
+  },
+  {
+   "id": 258,
+   "name": "ԱԼԻԿ",
+   "parent": 187,
+   "order": 0
+  },
+  {
+   "id": 259,
+   "name": "ՌԱՖԻԿ",
+   "parent": 185,
+   "order": 0
+  },
+  {
+   "id": 260,
+   "name": "ՍԱՄՎԵԼ",
+   "parent": 187,
+   "order": 1
+  },
+  {
+   "id": 261,
+   "name": "ՆԱՐԵԿ",
+   "parent": 189,
+   "order": 0
+  },
+  {
+   "id": 262,
+   "name": "ՀԱՅԿ",
+   "parent": 190,
+   "order": 0
+  },
+  {
+   "id": 263,
+   "name": "ՆՈՐԱՅՐ",
+   "parent": 189,
+   "order": 1
+  },
+  {
+   "id": 264,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 105,
+   "order": 0
+  },
+  {
+   "id": 265,
+   "name": "ԱՐՏՅՈՄ",
+   "parent": 105,
+   "order": 1
+  },
+  {
+   "id": 266,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 68,
+   "order": 2
+  },
+  {
+   "id": 267,
+   "name": "ԱՐԹՈՒՐ",
+   "parent": 136,
+   "order": 0
+  },
+  {
+   "id": 268,
+   "name": "ՍԵՐԳԵՅ",
+   "parent": 134,
+   "order": 0
+  }
+ ]
+}

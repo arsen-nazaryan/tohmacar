@@ -1,0 +1,15 @@
+{
+  "name": "Տոհմածառ",
+  "short_name": "Տոհմածառ",
+  "description": "Տոհմածառ՝ Շահբազից (1780) մինչև մեր օրերը",
+  "start_url": "/tohmacar/",
+  "scope": "/tohmacar/",
+  "display": "standalone",
+  "background_color": "#fbf8f3",
+  "theme_color": "#fbf8f3",
+  "icons": [
+    { "src": "/tohmacar/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/tohmacar/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/tohmacar/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
