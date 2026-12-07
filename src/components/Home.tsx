@@ -3,9 +3,9 @@ import { family } from '../lib/family';
 import { useI18n } from '../lib/i18n';
 import { BAND_IN, BAND_OUT, computeLayout, linkPath, MEDALLION_R, RING, wedgePath } from '../lib/layout';
 import { href, navigate, prefersReducedMotion } from '../hooks/useApp';
-import { CONTACT_URL, POSTER_PDF, POSTER_PNG, POSTER_THUMB } from '../config';
+import { PHONE_ARSEN, PHONE_SAMVEL, POSTER_PDF, POSTER_PNG, POSTER_THUMB } from '../config';
 import { GenerationsChart, NamesChart } from './Charts';
-import { IconArrow, IconDownload, IconList, IconTree } from './Icons';
+import { IconArrow, IconDownload, IconList, IconPhone, IconTree } from './Icons';
 import { SearchBox } from './Search';
 
 const layout = computeLayout(family);
@@ -69,9 +69,21 @@ function CountUp({ to }: { to: number }) {
   return <b ref={ref}>{v}</b>;
 }
 
+/** A small round button that dials the number on phones (and shows it as a tooltip on desktop). */
+function CallButton({ phone, who }: { phone: string; who: string }) {
+  const { t } = useI18n();
+  return (
+    <a className="call-btn" href={`tel:${phone}`} aria-label={`${t.call}: ${who}`} title={`${t.call} · ${phone.replace(/^(\+374)(\d{2})(\d{3})(\d{3})$/, '$1 $2 $3 $4')}`}>
+      <IconPhone width={18} height={18} />
+    </a>
+  );
+}
+
 export function Home() {
   const i18n = useI18n();
   const { t } = i18n;
+  const samvel = i18n.lang === 'hy' ? 'Սամվել Նազարյան' : 'Samvel Nazaryan';
+  const arsen = i18n.lang === 'hy' ? 'Արսեն Նազարյան' : 'Arsen Nazaryan';
   const total = family.people.length;
   const open = (id: number) => navigate(href.tree(id));
 
@@ -157,18 +169,20 @@ export function Home() {
             <div className="credits">
               <div className="credit">
                 <span className="avatar">{i18n.lang === 'hy' ? 'Ս' : 'S'}</span>
-                <div><small>{t.editorRole}</small><b>{i18n.lang === 'hy' ? 'Սամվել Նազարյան' : 'Samvel Nazaryan'}</b><span>{t.editorWhat}</span></div>
+                <div><small>{t.editorRole}</small><b>{samvel}</b><span>{t.editorWhat}</span></div>
+                <CallButton phone={PHONE_SAMVEL} who={samvel} />
               </div>
               <div className="credit">
                 <span className="avatar gold">{i18n.lang === 'hy' ? 'Ա' : 'A'}</span>
-                <div><small>{t.compilerRole}</small><b>{i18n.lang === 'hy' ? 'Արսեն Նազարյան' : 'Arsen Nazaryan'}</b><span>{t.compilerWhat}</span></div>
+                <div><small>{t.compilerRole}</small><b>{arsen}</b><span>{t.compilerWhat}</span></div>
+                <CallButton phone={PHONE_ARSEN} who={arsen} />
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="section container cta-row">
+      <section className="section container cta-row single">
         <div className="cta">
           <img className="thumb" src={POSTER_THUMB} alt="" loading="lazy" width={140} height={99} />
           <div>
@@ -178,13 +192,6 @@ export function Home() {
               <a className="btn btn-primary btn-sm" href={POSTER_PDF} download><IconDownload width={16} height={16} />{t.downloadPdf}</a>
               <a className="btn btn-ghost btn-sm" href={POSTER_PNG} download><IconDownload width={16} height={16} />{t.downloadPng}</a>
             </div>
-          </div>
-        </div>
-        <div className="cta">
-          <div>
-            <h3>{t.correctionsTitle}</h3>
-            <p>{t.correctionsText}</p>
-            {CONTACT_URL && <div className="actions"><a className="btn btn-gold btn-sm" href={CONTACT_URL} target="_blank" rel="noreferrer">{t.contact}</a></div>}
           </div>
         </div>
       </section>

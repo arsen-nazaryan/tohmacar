@@ -64,4 +64,4 @@ npm run build    # production build in dist/
 - **Collected by** Samvel Nazaryan, by hand, over many years.
 - **Digitised and built by** Arsen Nazaryan.
 
-If you find a mistake or a missing name, please get in touch. The tree grows with every correction.
+The tree grows with every correction: if you find a mistake or a missing name, let Arsen know.

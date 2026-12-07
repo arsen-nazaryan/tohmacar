@@ -2,10 +2,10 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { family } from './lib/family';
 import { I18nContext, makeI18n, useI18n, type Lang } from './lib/i18n';
 import { AppContext, href, navigate, useApp as useAppCtx, useHashRoute, useMediaQuery, useStored, type Route } from './hooks/useApp';
-import { GITHUB_URL } from './config';
+import { FACEBOOK_URL, INSTAGRAM_URL } from './config';
 import { Explorer } from './components/Explorer';
 import { Home } from './components/Home';
-import { IconHome, IconList, IconMoon, IconSearch, IconStar, IconSun, IconTree, LogoMark } from './components/Icons';
+import { IconFacebook, IconHome, IconInstagram, IconList, IconMoon, IconSearch, IconStar, IconSun, IconTree, LogoMark } from './components/Icons';
 import { ListPage } from './components/ListPage';
 import { SearchBox } from './components/Search';
 
@@ -90,7 +90,13 @@ function Footer() {
     <footer className="footer">
       <div className="container footer-inner">
         <span>© 2026 <b>{i18n.lang === 'hy' ? 'Արսեն Նազարյան' : 'Arsen Nazaryan'}</b> · {t.footerMade}</span>
-        <span>{t.updated}՝ {family.updated.split('-').reverse().join('.')} · <a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub</a></span>
+        <span className="footer-right">
+          {t.updated}՝ {family.updated.split('-').reverse().join('.')}
+          <span className="socials">
+            <a href={FACEBOOK_URL} target="_blank" rel="noreferrer" aria-label="Facebook" title="Facebook"><IconFacebook width={18} height={18} /></a>
+            <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram"><IconInstagram width={18} height={18} /></a>
+          </span>
+        </span>
       </div>
     </footer>
   );

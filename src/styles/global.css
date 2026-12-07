@@ -527,3 +527,14 @@ img, svg { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Call buttons beside the credits, social links in the footer */
+.credit > div { flex: 1; min-width: 0; }
+.call-btn { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); text-decoration: none; transition: color .2s, border-color .2s, background .2s; }
+.call-btn:hover { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+.cta-row.single { grid-template-columns: 1fr; }
+.footer-inner { align-items: center; }
+.footer-right { display: inline-flex; align-items: center; gap: 14px; }
+.socials { display: inline-flex; gap: 6px; }
+.socials a { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: var(--ink-2); border: 1px solid var(--line); transition: color .2s, border-color .2s; }
+.socials a:hover { color: var(--ink); border-color: var(--ink-3); }
