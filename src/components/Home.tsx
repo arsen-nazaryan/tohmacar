@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { family } from '../lib/family';
 import { useI18n } from '../lib/i18n';
 import { BAND_IN, BAND_OUT, computeLayout, linkPath, MEDALLION_R, RING, wedgePath } from '../lib/layout';
-import { href, navigate, prefersReducedMotion } from '../hooks/useApp';
+import { href, navigate, prefersReducedMotion, useApp } from '../hooks/useApp';
 import { PHONE_ARSEN, PHONE_SAMVEL, POSTER_PDF, POSTER_PNG, POSTER_THUMB } from '../config';
 import { GenerationsChart, NamesChart } from './Charts';
 import { IconArrow, IconDownload, IconList, IconPhone, IconTree } from './Icons';
@@ -69,11 +69,26 @@ function CountUp({ to }: { to: number }) {
   return <b ref={ref}>{v}</b>;
 }
 
-/** A small round button that dials the number on phones (and shows it as a tooltip on desktop). */
+/**
+ * A small round button: on phones it dials the number; on computers (which usually
+ * have nothing to handle tel: links) it copies the number and says so.
+ */
 function CallButton({ phone, who }: { phone: string; who: string }) {
   const { t } = useI18n();
+  const { toast } = useApp();
+  const pretty = phone.replace(/^(\+374)(\d{2})(\d{3})(\d{3})$/, '$1 $2 $3 $4');
+  const onClick = async (e: React.MouseEvent) => {
+    if (matchMedia('(pointer: coarse)').matches) return; // let the phone dial
+    e.preventDefault();
+    try {
+      await navigator.clipboard.writeText(phone);
+      toast(`${t.numberCopied} ${pretty}`);
+    } catch {
+      toast(pretty);
+    }
+  };
   return (
-    <a className="call-btn" href={`tel:${phone}`} aria-label={`${t.call}: ${who}`} title={`${t.call} · ${phone.replace(/^(\+374)(\d{2})(\d{3})(\d{3})$/, '$1 $2 $3 $4')}`}>
+    <a className="call-btn" href={`tel:${phone}`} onClick={onClick} aria-label={`${t.call}: ${who}, ${pretty}`} title={`${t.call} · ${pretty}`}>
       <IconPhone width={18} height={18} />
     </a>
   );
