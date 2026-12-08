@@ -1,10 +1,11 @@
 import type { Family, Person } from './family';
 
 /** Radial layout: the root in the centre, one ring per generation. Units are abstract (≈ mm on the A0 poster). */
-export const RING = [0, 0, 62, 122, 176, 224, 270, 316, 362];
-export const PILL_L = [0, 0, 36, 46, 36, 32, 32, 32, 32];
-export const PILL_T = [0, 0, 12, 13, 8.2, 6.9, 6.9, 6.9, 6.9];
-export const FONT = [0, 0, 4.6, 5.2, 4.4, 3.95, 3.95, 3.95, 3.95];
+/** Index = generation. Keep in step with tools/poster.cs. */
+export const RING = [0, 0, 58, 112, 162, 206, 246, 286, 324, 362];
+export const PILL_L = [0, 0, 36, 46, 36, 30, 30, 30, 30, 30];
+export const PILL_T = [0, 0, 12, 13, 8.2, 6.9, 6.9, 6.9, 6.9, 6.9];
+export const FONT = [0, 0, 4.6, 5.2, 4.4, 3.95, 3.95, 3.95, 3.95, 3.95];
 export const MEDALLION_R = 30;
 export const BAND_IN = 384;
 export const BAND_OUT = 404;

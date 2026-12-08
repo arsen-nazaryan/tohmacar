@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, type RefObjec
 import { select } from 'd3-selection';
 import 'd3-transition';
 import { zoom, zoomIdentity, type ZoomBehavior } from 'd3-zoom';
+import { upperHy } from '../lib/armenian';
 import { family, lineageIds, ROMAN, type Person } from '../lib/family';
 import { lineageText, useI18n } from '../lib/i18n';
 import {
@@ -187,7 +188,7 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
             const rr = bottom ? rm + 2.3 : rm - 2.3;
             const a = polar(rr, bottom ? mid + span / 2 : mid - span / 2);
             const b = polar(rr, bottom ? mid - span / 2 : mid + span / 2);
-            const label = i18n.lang === 'hy' ? i18n.t.branchOf(head.name).toLocaleUpperCase('hy') : head.latin.toUpperCase();
+            const label = i18n.lang === 'hy' ? upperHy(i18n.t.branchOf(head.name)) : head.latin.toUpperCase();
             const arcLen = (rm * (s.hi - s.lo) * Math.PI) / 180;
             return (
               <g key={s.id} className={`t-wedge ${branch !== null && s.branch !== branch ? 'off' : ''}`}>
@@ -202,7 +203,7 @@ export function TreeCanvas({ selectedId, meId, branch, gen, insets, onSelect, co
             );
           })}
           {/* generation labels in the empty top wedge */}
-          {[3, 4, 5, 6, 7, 8].map((g) => (
+          {Array.from({ length: family.generations - 2 }, (_, i) => i + 3).map((g) => (
             <g key={g} className="gen-ring-label" textAnchor="middle">
               <text y={-RING[g] - 0.6} fontSize="6" fontWeight="300">{ROMAN[g]}</text>
               <text y={-RING[g] + 4.6} fontSize="3.1" letterSpacing="0.4">{i18n.t.genShort.toLocaleUpperCase(i18n.lang === 'hy' ? 'hy' : 'en')}</text>

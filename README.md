@@ -1,6 +1,6 @@
 # Տոհմածառ · Tohmatsar
 
-**An interactive family tree: 267 people, eight generations, five branches, from Shahbaz (1780) to today.**
+**An interactive family tree: 274 people, nine generations, five branches, from Shahbaz (1780) to today.**
 
 🌳 **Live site:** https://arsen-nazaryan.github.io/tohmacar/
 

@@ -107,7 +107,9 @@ export function Home() {
       <section className="hero">
         <div className="container hero-grid">
           <div>
-            <span className="eyebrow">{t.heroEyebrow}</span>
+            <span className="eyebrow">
+              {family.byId.get(family.rootId)!.year} · {family.generations} {t.statGenerations} · {family.branches.length} {t.statBranches}
+            </span>
             <h1>{t.heroTitle1} <em>{t.heroTitle2}</em></h1>
             <p className="lede">{t.heroLede}</p>
             <SearchBox variant="hero" onPick={open} />

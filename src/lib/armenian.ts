@@ -3,11 +3,17 @@
 const ARMENIAN = /[Ա-և]/;
 export const isArmenian = (s: string) => ARMENIAN.test(s);
 
-/** "ՀԱՐՈՒԹՅՈՒՆ" -> "Հարություն" */
+/**
+ * "ՀԱՐՈՒԹՅՈՒՆ" -> "Հարություն", "ԳԵՎՈՐԳ" -> "Գևորգ".
+ * Upper case has no "և", so the source writes ԵՎ; inside a word it becomes "և" again.
+ */
 export function titleCase(name: string): string {
-  const lower = name.toLocaleLowerCase('hy');
+  const lower = name.toLocaleLowerCase('hy').replace(/(?<=[ա-ֆ])եվ/g, 'և');
   return lower.charAt(0).toLocaleUpperCase('hy') + lower.slice(1);
 }
+
+/** Upper case that keeps "և" as ԵՎ (the default casing gives ԵՒ). */
+export const upperHy = (s: string) => s.replace(/և/g, 'եվ').toLocaleUpperCase('hy');
 
 /** Genitive (սեռական հոլով) of a first name: Սամվել -> Սամվելի, Եղո -> Եղոյի, Ժորա -> Ժորայի. */
 export function genitive(name: string): string {

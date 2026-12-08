@@ -50,5 +50,5 @@ const people = rows
   .map((r) => ({ id: r.id, name: r.name, ...(r.year ? { year: r.year } : {}), parent: r.parent === -1 ? null : r.parent, order: order.get(r.id) }))
   .sort((a, b) => a.id - b.id);
 
-writeFileSync(resolve(root, 'src/data/family.json'), JSON.stringify({ updated: '2026-12-07', people }, null, 1) + '\n');
+writeFileSync(resolve(root, 'src/data/family.json'), JSON.stringify({ updated: '2026-12-08', people }, null, 1) + '\n');
 console.log(`family.json: ${people.length} people`);
